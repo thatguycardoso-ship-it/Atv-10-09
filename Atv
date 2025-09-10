@@ -1,0 +1,11 @@
+import 'dart:io';
+void main(){
+stdout.write("digite a sua idade");
+int idade = int.parse(stdin.readLineSync()!);
+
+if(idade >= 16){
+print ("você tem permição para votar");
+}else ();
+Print ("voce ainda não tem idade para votar");
+ }
+}
